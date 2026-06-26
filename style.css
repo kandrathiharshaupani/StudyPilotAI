@@ -1,0 +1,513 @@
+/* ===================================================
+   STUDYPILOT AI PREMIUM UI
+=================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   BACKGROUND
+=========================== */
+
+.stApp{
+
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #2563eb
+    );
+
+    background-size:cover;
+
+    background-attachment:fixed;
+
+    color:white;
+
+}
+
+/* Dark Overlay */
+
+.stApp::before{
+
+content:"";
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.35);
+
+z-index:-1;
+
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+section[data-testid="stSidebar"]{
+
+background:rgba(10,20,40,.92);
+
+backdrop-filter:blur(25px);
+
+border-right:1px solid rgba(255,255,255,.1);
+
+}
+
+section[data-testid="stSidebar"] *{
+
+color:white!important;
+
+}
+
+/* ===========================
+   TITLES
+=========================== */
+
+.main-title{
+
+font-size:42px;
+
+font-weight:800;
+
+color:white;
+
+}
+
+.sub-title{
+
+font-size:18px;
+
+color:#dbeafe;
+
+margin-bottom:20px;
+
+}
+
+.section-heading{
+
+font-size:28px;
+
+font-weight:700;
+
+color:white;
+
+margin-top:15px;
+
+}
+
+/* ===========================
+   GLASS CARD
+=========================== */
+
+.glass-card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+border-radius:24px;
+
+padding:25px;
+
+border:1px solid rgba(255,255,255,.15);
+
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+margin-bottom:20px;
+
+color:white;
+
+}
+
+/* ===========================
+   METRIC CARD
+=========================== */
+
+.metric-card{
+
+background:linear-gradient(
+
+135deg,
+
+rgba(255,255,255,.12),
+
+rgba(255,255,255,.05)
+
+);
+
+padding:22px;
+
+border-radius:22px;
+
+text-align:center;
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.1);
+
+transition:.3s;
+
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+}
+
+.metric-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+}
+
+/* ===========================
+   TASK CARD
+=========================== */
+
+.task-card{
+
+background:rgba(255,255,255,.08);
+
+padding:22px;
+
+border-radius:20px;
+
+margin-bottom:18px;
+
+border-left:6px solid #3b82f6;
+
+backdrop-filter:blur(15px);
+
+color:white;
+
+}
+
+/* ===========================
+   PROFILE CARD
+=========================== */
+
+.profile-card{
+
+background:rgba(255,255,255,.08);
+
+padding:25px;
+
+border-radius:20px;
+
+backdrop-filter:blur(15px);
+
+text-align:center;
+
+color:white;
+
+}
+/* ===========================
+   BUTTONS
+=========================== */
+
+.stButton>button{
+
+width:100%;
+
+height:50px;
+
+border-radius:14px;
+
+border:none;
+
+background:linear-gradient(
+135deg,
+#2563eb,
+#7c3aed
+);
+
+color:white!important;
+
+font-size:16px;
+
+font-weight:600;
+
+transition:.3s;
+
+box-shadow:0 8px 20px rgba(37,99,235,.35);
+
+}
+
+.stButton>button:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 15px 30px rgba(37,99,235,.55);
+
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input,
+.stDateInput input{
+
+background:white!important;
+
+color:black!important;
+
+border-radius:12px!important;
+
+border:2px solid #3b82f6!important;
+
+padding:12px;
+
+}
+
+/* ===========================
+   SELECT BOX
+=========================== */
+
+div[data-baseweb="select"]>div{
+
+background:white!important;
+
+color:black!important;
+
+border-radius:12px;
+
+}
+
+div[data-baseweb="select"] *{
+
+color:black!important;
+
+}
+
+/* ===========================
+   LABELS
+=========================== */
+
+label{
+
+color:white!important;
+
+font-weight:600;
+
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+h1,h2,h3,h4,h5,h6{
+
+color:white!important;
+
+font-weight:700;
+
+}
+
+p{
+
+color:#e5e7eb!important;
+
+}
+
+span{
+
+color:white!important;
+
+}
+
+/* ===========================
+   PROGRESS BAR
+=========================== */
+
+.stProgress>div>div>div{
+
+background:linear-gradient(
+90deg,
+#2563eb,
+#7c3aed
+);
+
+}
+
+/* ===========================
+   METRICS
+=========================== */
+
+[data-testid="stMetric"]{
+
+background:rgba(255,255,255,.08);
+
+padding:18px;
+
+border-radius:18px;
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,.12);
+
+}
+
+/* ===========================
+   SUCCESS
+=========================== */
+
+.stSuccess{
+
+border-radius:16px;
+
+}
+
+/* ===========================
+   WARNING
+=========================== */
+
+.stWarning{
+
+border-radius:16px;
+
+}
+
+/* ===========================
+   ERROR
+=========================== */
+
+.stError{
+
+border-radius:16px;
+
+}
+
+/* ===========================
+   INFO
+=========================== */
+
+.stInfo{
+
+border-radius:16px;
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#111827;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#3b82f6;
+
+border-radius:10px;
+
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+img{
+
+border-radius:18px;
+
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+.glass-card,
+.metric-card,
+.task-card{
+
+animation:fadeUp .6s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0px);
+
+}
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width:900px){
+
+.main-title{
+
+font-size:30px;
+
+}
+
+.metric-card{
+
+margin-bottom:15px;
+
+}
+
+}
+/* ===========================
+   FIX SIDEBAR TOGGLE
+=========================== */
+
+header[data-testid="stHeader"]{
+    display:block !important;
+    visibility:visible !important;
+    height:3.5rem !important;
+    background:transparent !important;
+    z-index:999999 !important;
+}
+
+button[kind="header"]{
+    display:flex !important;
+    visibility:visible !important;
+    opacity:1 !important;
+    z-index:999999 !important;
+}
+
+[data-testid="collapsedControl"]{
+    display:flex !important;
+    visibility:visible !important;
+    opacity:1 !important;
+    z-index:999999 !important;
+}
