@@ -1,3 +1,4 @@
+import os
 import google.generativeai as genai
 import streamlit as st
 
@@ -5,8 +6,11 @@ import streamlit as st
 # GEMINI CONFIGURATION
 # =====================================
 
-# Replace with your API Key
-API_KEY = "YOUR_GEMINI_API_KEY"
+API_KEY = os.getenv("GEMINI_API_KEY")
+
+if not API_KEY:
+    st.error("Gemini API key is missing. Please configure GEMINI_API_KEY.")
+    st.stop()
 
 genai.configure(api_key=API_KEY)
 
